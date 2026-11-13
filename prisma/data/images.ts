@@ -52,6 +52,7 @@ export const productImages: Record<string, SeedImage[]> = {
   "bespoke-dual-loop-brass-chandelier": [
     { id: "51308af04c19ef6098460b6d.jpg", alt: "Long hand-pierced brass chandelier with two cylinder crowns and a lit oval loop over a dining table" },
     { id: "8c4dfd7d58061abe8f730250.jpg", alt: "The same pierced brass chandelier seen from the living room, its curved arms and LED oval glowing" },
+    { id: "a8ec890d202ff9cf4ad74a14.jpg", alt: "Full span of the pierced brass chandelier, lit, casting patterns across the ceiling" },
   ],
   "hand-hammered-copper-bathtub": [
     { id: "e5d296b826d03c18fdf911a8.jpg", alt: "Oval hand-hammered copper freestanding bathtub seen from the side, in the workshop" },
