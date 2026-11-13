@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import { ImageSlot } from "@/components/ui";
-import { formatCents } from "@/lib/money";
+import { formatPrice } from "@/lib/money";
 import type { ProductCard as ProductCardData } from "@/lib/queries";
 
 export function ProductCard({
@@ -31,7 +31,7 @@ export function ProductCard({
           {product.name}
         </h3>
         <span className="shrink-0 text-[15px] text-muted">
-          {formatCents(product.priceCents, product.currency)}
+          {formatPrice(product.priceCents, product.currency)}
         </span>
       </div>
 

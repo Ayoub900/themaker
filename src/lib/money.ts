@@ -28,6 +28,19 @@ export function formatCents(cents: number, code: string = currency.code): string
   return formatterFor(code, Number.isInteger(value) ? 0 : 2).format(value);
 }
 
+/**
+ * A price of zero means "price on request": large commissioned pieces are
+ * quoted by hand, so they show no price and cannot go in the cart.
+ */
+export function isPriceOnRequest(cents: number): boolean {
+  return cents <= 0;
+}
+
+/** formatCents, or "Price on request" for an unpriced piece. */
+export function formatPrice(cents: number, code: string = currency.code): string {
+  return isPriceOnRequest(cents) ? "Price on request" : formatCents(cents, code);
+}
+
 /** "240" or "240.50" from a form field -> 24000 */
 export function parsePriceToCents(input: string | number): number {
   if (typeof input === "number") return Math.round(input * 100);

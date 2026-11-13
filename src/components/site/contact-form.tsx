@@ -24,6 +24,9 @@ export function ContactForm() {
   const requested = params.get("topic")?.toUpperCase();
   const initialTopic =
     TOPICS.find((topic) => topic.value === requested)?.value ?? "COMMISSION";
+  // "Request a quote" on a piece priced on request names it in the message.
+  const about = params.get("about")?.slice(0, 120);
+  const initialBody = about ? `I'd like a quote for the ${about}.\n\n` : undefined;
 
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [message, setMessage] = useState("");
@@ -171,6 +174,7 @@ export function ContactForm() {
         <textarea
           id="body"
           name="body"
+          defaultValue={initialBody}
           required
           rows={7}
           className={`${fieldClass} resize-y`}

@@ -309,7 +309,11 @@ export function ProductForm({ product }: { product?: ProductFormValues }) {
 
         <Panel title="Price">
           <div className="grid gap-5 p-4 sm:p-6 sm:grid-cols-2">
-            <Field label={`Price (${currency.symbol})`} error={error("priceCents")}>
+            <Field
+              label={`Price (${currency.symbol})`}
+              hint="Put 0 for “price on request”: the page then shows a quote button instead of the cart."
+              error={error("priceCents")}
+            >
               <input
                 name="price"
                 inputMode="decimal"

@@ -49,4 +49,12 @@ export const productImages: Record<string, SeedImage[]> = {
   "hammered-copper-verdigris-pendant": [
     { id: "69f37a6ebdff77666f68dd99.jpg", alt: "Hammered copper bell pendant with a blue-green verdigris band, lit, hanging by a window" },
   ],
+  "bespoke-dual-loop-brass-chandelier": [
+    { id: "51308af04c19ef6098460b6d.jpg", alt: "Long hand-pierced brass chandelier with two cylinder crowns and a lit oval loop over a dining table" },
+    { id: "8c4dfd7d58061abe8f730250.jpg", alt: "The same pierced brass chandelier seen from the living room, its curved arms and LED oval glowing" },
+  ],
+  "hand-hammered-copper-bathtub": [
+    { id: "e5d296b826d03c18fdf911a8.jpg", alt: "Oval hand-hammered copper freestanding bathtub seen from the side, in the workshop" },
+    { id: "4b88218298ffec9c7b07279c.jpg", alt: "Hammered copper slipper bathtub with a raised back, in front of a copperware shop in the medina" },
+  ],
 };

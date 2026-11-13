@@ -3,7 +3,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { currency } from "@/config/site";
 import { prisma } from "@/lib/prisma";
 import { rateLimit, requestIp } from "@/lib/rate-limit";
-import { orderTotals } from "@/lib/money";
+import { isPriceOnRequest, orderTotals } from "@/lib/money";
 import { makeOrderNumber } from "@/lib/utils";
 import { checkoutSchema, fieldErrors } from "@/lib/validation";
 
@@ -63,6 +63,16 @@ export async function POST(request: NextRequest) {
       {
         message:
           "Something in your cart is no longer in the catalogue. Remove it and try again.",
+      },
+      { status: 409 },
+    );
+  }
+
+  if (input.items.some((item) => isPriceOnRequest(byId.get(item.productId)!.priceCents))) {
+    return NextResponse.json(
+      {
+        message:
+          "A piece in your cart is priced on request. Remove it and ask us for a quote instead.",
       },
       { status: 409 },
     );

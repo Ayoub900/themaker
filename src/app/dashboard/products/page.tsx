@@ -19,7 +19,7 @@ import {
   Th,
 } from "@/components/dashboard/ui";
 import { deleteProduct } from "@/app/dashboard/actions";
-import { formatCents } from "@/lib/money";
+import { formatPrice } from "@/lib/money";
 import { prisma } from "@/lib/prisma";
 import { formatDate, plural } from "@/lib/utils";
 
@@ -143,7 +143,7 @@ export default async function ProductsListPage({
                     {product.collection}
                   </Td>
                   <Td label="Price" className="lining-nums tabular-nums">
-                    {formatCents(product.priceCents, product.currency)}
+                    {formatPrice(product.priceCents, product.currency)}
                   </Td>
                   <Td
                     label="In stock"

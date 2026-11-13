@@ -182,4 +182,60 @@ export const products: SeedProduct[] = [
       { label: "Form", value: "Bell shade, black cord, brass fitting" },
     ],
   },
+  {
+    slug: "bespoke-dual-loop-brass-chandelier",
+    name: "Bespoke dual-loop chandelier",
+    reference: "06 / 24",
+    material: "Brass or copper, hand-pierced",
+    collection: "Light",
+    summary:
+      "A monumental made-to-order chandelier: pierced brass cylinders and sweeping curved arms, with warm inner light and a continuous LED oval.",
+    description:
+      "A statement piece that joins Moroccan metalwork with contemporary architectural lighting. Made by hand to order, it is built to anchor a large living room, a dining room or a hotel interior.\n\n" +
+      "**The silhouette.** An elongated, dual-loop structure: bold cylindrical crowns joined by sweeping curved arms that run across the ceiling.\n\n" +
+      "**Hand-piercing (takhram).** Every surface is perforated and engraved by our artisans with traditional hand tools. Lit, the filigree throws geometric patterns of light across the ceiling and walls.\n\n" +
+      "**Two layers of light.** Warm light glows inside the pierced cylinders, while a continuous linear LED runs along the lower oval frame — an ambient architectural glow together with the warmth of the handwork.\n\n" +
+      "**Made to your project.** Overall size, drop height, metal finish (raw yellow brass, aged patina or red copper) and light colour temperature are all set to your space. Write to us with your room dimensions and we send a fixed price.",
+    priceCents: 0,
+    stock: 0,
+    leadTime: "Made to order, quoted per project",
+    dimensions: "Made to your dimensions",
+    care: "Dust with a soft dry cloth. Leave the brass to develop its patina, or ask us about re-polishing.",
+    imageSlot: "[ product — bespoke dual-loop chandelier ]",
+    featured: true,
+    specs: [
+      { label: "Metal", value: "Raw yellow brass, aged patina or red copper" },
+      { label: "Work", value: "Hand-pierced and engraved (takhram)" },
+      { label: "Light", value: "Warm inner light in the cylinders, continuous LED along the oval" },
+      { label: "Made to order", value: "Size, drop height, finish and colour temperature" },
+    ],
+  },
+  {
+    slug: "hand-hammered-copper-bathtub",
+    name: "Hand-hammered copper bathtub",
+    reference: "07 / 24",
+    material: "Pure red copper, 2–2.5 mm, hand-hammered",
+    collection: "Bath",
+    summary:
+      "A deep oval freestanding soaking tub, hand-hammered from heavy-gauge pure red copper.",
+    description:
+      "A bathtub made as a piece of metalwork: traditional handwork with a clean, contemporary line. It is raised from heavy-gauge pure red copper, 2 to 2.5 mm thick, and makes the centrepiece of a bathroom, a boutique hotel suite or a private spa.\n\n" +
+      "**Made entirely by hand.** Our metalworkers hammer every tub blow by blow, which gives the surface a soft, organic texture. No two are the same.\n\n" +
+      "**Heavy-gauge pure copper.** Thick solid copper is built to last for generations. It holds heat well, so the water stays warm longer, and it does not rust.\n\n" +
+      "**An oval made for soaking.** Clean flowing lines, a smooth rounded rim for the neck and back, and a deep basin for a full-body soak.\n\n" +
+      "**A living finish.** The warm copper glow catches the light and slowly deepens into a rich patina over the years.",
+    priceCents: 0,
+    stock: 0,
+    leadTime: "Made to order, quoted per project",
+    dimensions: "Made to your dimensions",
+    care: "Rinse and wipe dry after use with a soft cloth. Avoid abrasive or acidic cleaners; the patina is part of the finish.",
+    imageSlot: "[ product — hand-hammered copper bathtub ]",
+    featured: true,
+    specs: [
+      { label: "Metal", value: "Heavy-gauge pure red copper, 2–2.5 mm" },
+      { label: "Style", value: "Deep oval freestanding soaking tub" },
+      { label: "Finish", value: "Hand-hammered exterior, smooth-hammered interior" },
+      { label: "Drainage", value: "Pre-cut standard drain opening, ready to install" },
+    ],
+  },
 ];

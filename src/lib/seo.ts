@@ -209,18 +209,24 @@ export function productLd(product: ProductLdInput) {
     brand: { "@type": "Brand", name: site.name },
     manufacturer: { "@id": ORG_ID },
     countryOfOrigin: site.country,
-    offers: {
-      "@type": "Offer",
-      url,
-      priceCurrency: product.currency,
-      price: (product.priceCents / 100).toFixed(2),
-      availability:
-        (product.stock ?? 0) > 0
-          ? "https://schema.org/InStock"
-          : "https://schema.org/BackOrder",
-      itemCondition: "https://schema.org/NewCondition",
-      seller: { "@id": ORG_ID },
-    },
+    // A piece priced on request has no price to state, and an Offer without
+    // one is invalid for Google, so it is left out.
+    ...(product.priceCents > 0
+      ? {
+          offers: {
+            "@type": "Offer",
+            url,
+            priceCurrency: product.currency,
+            price: (product.priceCents / 100).toFixed(2),
+            availability:
+              (product.stock ?? 0) > 0
+                ? "https://schema.org/InStock"
+                : "https://schema.org/BackOrder",
+            itemCondition: "https://schema.org/NewCondition",
+            seller: { "@id": ORG_ID },
+          },
+        }
+      : {}),
   };
 }
 

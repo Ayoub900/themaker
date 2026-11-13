@@ -6,10 +6,10 @@ import { Markdown } from "@/components/markdown";
 import { AddToCart } from "@/components/shop/add-to-cart";
 import { ProductGallery } from "@/components/shop/product-gallery";
 import { ProductGrid } from "@/components/shop/product-card";
-import { Container, Eyebrow, SectionHeading } from "@/components/ui";
+import { ButtonLink, Container, Eyebrow, SectionHeading } from "@/components/ui";
 import { clusterForCollection, getCluster } from "@/config/clusters";
 import { policies, shipping, site } from "@/config/site";
-import { formatCents } from "@/lib/money";
+import { formatCents, formatPrice, isPriceOnRequest } from "@/lib/money";
 import {
   getPostsBySlugs,
   getPostsForProduct,
@@ -77,6 +77,7 @@ export default async function ProductPage({
     ...guide.filter((pillar) => !recommendedIn.some((post) => post.id === pillar.id)),
   ].slice(0, 3);
   const inStock = (product.stock ?? 0) > 0;
+  const onRequest = isPriceOnRequest(product.priceCents);
 
   const details = [
     { label: "Reference", value: product.reference },
@@ -140,34 +141,51 @@ export default async function ProductPage({
 
             <div className="flex flex-wrap items-baseline gap-4 border-y border-ink/12 py-6">
               <span className="font-serif text-[2.25rem] font-normal leading-none lining-nums">
-                {formatCents(product.priceCents, product.currency)}
+                {formatPrice(product.priceCents, product.currency)}
               </span>
               <span className="text-[13px] text-faint">
                 {inStock ? `${product.stock} in stock · ${product.leadTime}` : product.leadTime}
               </span>
             </div>
 
-            <AddToCart
-              inStock={inStock}
-              line={{
-                productId: product.id,
-                slug: product.slug,
-                name: product.name,
-                material: product.material,
-                reference: product.reference,
-                unitCents: product.priceCents,
-                imageSlot: product.imageSlot,
-                image: product.images[0] ?? null,
-              }}
-            />
+            {onRequest ? (
+              <div className="flex flex-col gap-4">
+                <ButtonLink
+                  href={`/contact?topic=commission&about=${encodeURIComponent(product.name)}`}
+                  className="self-start"
+                >
+                  Request a quote
+                </ButtonLink>
+                <p className="text-[13px] leading-relaxed text-faint">
+                  Made to your size, finish and light. Tell us about your space and we
+                  send a fixed price within two working days. {policies.warranty}.
+                </p>
+              </div>
+            ) : (
+              <>
+                <AddToCart
+                  inStock={inStock}
+                  line={{
+                    productId: product.id,
+                    slug: product.slug,
+                    name: product.name,
+                    material: product.material,
+                    reference: product.reference,
+                    unitCents: product.priceCents,
+                    imageSlot: product.imageSlot,
+                    image: product.images[0] ?? null,
+                  }}
+                />
 
-            <p className="text-[13px] leading-relaxed text-faint">
-              Free shipping over {formatCents(shipping.freeThresholdCents)}. {policies.warranty}.{" "}
-              <Link href="/shipping" className="border-b border-gold pb-0.5 text-muted hover:text-gold">
-                Shipping and returns
-              </Link>
-              .
-            </p>
+                <p className="text-[13px] leading-relaxed text-faint">
+                  Free shipping over {formatCents(shipping.freeThresholdCents)}. {policies.warranty}.{" "}
+                  <Link href="/shipping" className="border-b border-gold pb-0.5 text-muted hover:text-gold">
+                    Shipping and returns
+                  </Link>
+                  .
+                </p>
+              </>
+            )}
 
             <Markdown content={product.description} className="mt-2" />
 

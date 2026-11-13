@@ -1,6 +1,6 @@
 import { clusters } from "@/config/clusters";
 import { absoluteUrl, address, contact, policies, shipping, site } from "@/config/site";
-import { formatCents } from "@/lib/money";
+import { formatCents, formatPrice } from "@/lib/money";
 import { getPosts, getProducts } from "@/lib/queries";
 
 export const revalidate = 3600;
@@ -57,7 +57,7 @@ export async function GET() {
     "## Catalogue",
     "",
     ...products.map((product) =>
-      link(product.name, `/products/${product.slug}`, `${product.material}, ${formatCents(product.priceCents)}. ${product.summary}`),
+      link(product.name, `/products/${product.slug}`, `${product.material}, ${formatPrice(product.priceCents)}. ${product.summary}`),
     ),
     "",
     "## Pages",
