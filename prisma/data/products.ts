@@ -238,4 +238,116 @@ export const products: SeedProduct[] = [
       { label: "Form", value: "Bell shade, black cord, brass fitting" },
     ],
   },
+  {
+    slug: "teardrop-pierced-brass-pendant-lamp",
+    name: "Teardrop pierced brass pendant lamp",
+    reference: "08 / 24",
+    material: "Solid yellow brass, hand-pierced",
+    collection: "Light",
+    summary:
+      "A hand-chiselled, hand-pierced solid brass pendant in a flowing rounded form, made to hang from a carved Moroccan ceiling.",
+    description:
+      "An exceptional piece of traditional Moroccan metalwork, made by a master artisan to bring warmth and elegance to a high-end interior.\n\n" +
+      "**Pure handcraft.** Solid yellow brass, hand-chiselled and hand-pierced with harmonious geometric and floral patterns inspired by classic Andalusian design.\n\n" +
+      "**A seamless form.** A flowing, spherical silhouette, like a teardrop or a single orb, gives the lamp a balanced presence on the ceiling.\n\n" +
+      "**Light.** Lit, the piercing throws warm reflections across the walls and ceiling for a calm, refined atmosphere.\n\n" +
+      "**At home in plasterwork.** It sits naturally beneath traditional Moroccan gypsum (gebs) ceilings, as a focal point for living rooms, reception areas and hallways.",
+    priceCents: 0,
+    stock: 0,
+    leadTime: "Made to order, quoted per project",
+    dimensions: "Made to your dimensions",
+    care: "Dust with a soft dry cloth. Leave the brass to develop its patina, or ask us about re-polishing.",
+    imageSlot: "[ product — teardrop pierced brass pendant ]",
+    featured: false,
+    specs: [
+      { label: "Metal", value: "Solid yellow brass" },
+      { label: "Work", value: "Hand-chiselled and hand-pierced" },
+      { label: "Form", value: "Seamless teardrop-orb silhouette" },
+      { label: "Use", value: "Living rooms, reception areas, hallways" },
+    ],
+  },
+  {
+    slug: "teardrop-pierced-brass-table-floor-lamp",
+    name: "Teardrop pierced brass table & floor lamp",
+    reference: "09 / 24",
+    material: "Solid yellow brass, hand-pierced",
+    collection: "Light",
+    summary:
+      "A slender teardrop lamp in hand-pierced solid brass on a polished round brass base, for a table, console or corner.",
+    description:
+      "A piece that joins the heritage of Moroccan craft with a sleek, flowing modern line. Made by a master artisan to bring warmth and a sense of luxury to any corner of the home.\n\n" +
+      "**Pure handcraft.** Solid yellow brass, hand-chiselled and hand-pierced with geometric and floral patterns that show the skill of the maker.\n\n" +
+      "**A fluid silhouette.** An elegant teardrop body rises from a sturdy, polished circular brass base that keeps it steady and adds to its presence.\n\n" +
+      "**Warm light.** Lit, golden light filters through the fine piercing and casts soft, patterned shadows over nearby walls and surfaces.\n\n" +
+      "**Versatile.** Place it on a side table, console or entryway, or in the corner of a living room or bedroom: a striking centrepiece lit or unlit.",
+    priceCents: 0,
+    stock: 0,
+    leadTime: "Made to order, quoted per project",
+    dimensions: "Table or floor height on request",
+    care: "Dust with a soft dry cloth. Leave the brass to develop its patina, or ask us about re-polishing.",
+    imageSlot: "[ product — teardrop brass table lamp ]",
+    featured: false,
+    specs: [
+      { label: "Metal", value: "Solid yellow brass" },
+      { label: "Work", value: "Hand-chiselled and hand-pierced" },
+      { label: "Base", value: "Polished round brass base" },
+      { label: "Placement", value: "Side table, console, entryway or floor corner" },
+    ],
+  },
+  {
+    slug: "flamas-pierced-brass-bell-pendant-lamp",
+    name: "Flamas pierced brass bell pendant lamp",
+    reference: "10 / 24",
+    material: "Solid yellow brass, hand-pierced",
+    collection: "Light",
+    summary:
+      "A hand-chiselled, hand-pierced solid brass pendant in a graceful bell shape, for corridors, entryways and living spaces.",
+    description:
+      "An exquisite piece of traditional Moroccan metalwork, made by a master artisan from high-grade solid yellow brass. Its bell shape brings a note of oriental luxury and warm sophistication to a home.\n\n" +
+      "**Pure handcraft.** Intricate hand-chiselled, hand-pierced openwork, made entirely by hand in the tradition of classical Moroccan metal artistry.\n\n" +
+      "**A graceful bell.** The smooth profile sends the light downward and diffuses it, casting delicate geometric shadows across the surrounding walls and ceiling.\n\n" +
+      "**Warm light.** Lit, it makes a cosy, welcoming atmosphere that sits as well in a traditional interior as in a modern one.\n\n" +
+      "**Suited to the architecture.** Made for corridors, entryways, stairwells and intimate living spaces, as a statement piece of lighting.",
+    priceCents: 0,
+    stock: 0,
+    leadTime: "Made to order, quoted per project",
+    dimensions: "Made to your dimensions",
+    care: "Dust with a soft dry cloth. Leave the brass to develop its patina, or ask us about re-polishing.",
+    imageSlot: "[ product — flamas brass bell pendant ]",
+    featured: false,
+    specs: [
+      { label: "Metal", value: "Solid yellow brass" },
+      { label: "Work", value: "Hand-chiselled and hand-pierced" },
+      { label: "Form", value: "Bell shade" },
+      { label: "Use", value: "Corridors, entryways, stairwells, living spaces" },
+    ],
+  },
+  {
+    slug: "tars-multi-tiered-brass-chandelier",
+    name: "Tars multi-tiered brass chandelier",
+    reference: "11 / 24",
+    material: "Solid yellow brass, hand-pierced",
+    collection: "Light",
+    summary:
+      "A grand multi-tiered pierced brass chandelier, its tiers joined by a wide decorative ring (tars), made for high ceilings and double-height halls.",
+    description:
+      "A majestic piece of traditional Moroccan metalwork, made by a master artisan from high-grade solid yellow brass. It is designed as the centrepiece of a high ceiling, a double-height atrium or a grand entrance.\n\n" +
+      "**Pure handcraft.** Complex hand-chiselled, hand-pierced openwork across several cascading tiers, joined by a horizontal decorative ring (the tars).\n\n" +
+      "**Scale and presence.** Made to anchor a large space: it draws the eye upward and fills the room with a warm, enveloping glow.\n\n" +
+      "**Light.** Lit, thousands of pierced openings throw intricate geometric shadows over the walls and ceiling.\n\n" +
+      "**Architectural harmony.** It complements traditional and transitional interiors with ornate plasterwork: riads, villas, hotel lobbies and great halls.",
+    priceCents: 0,
+    stock: 0,
+    leadTime: "Made to order, quoted per project",
+    dimensions: "Made to your dimensions",
+    care: "Dust with a soft dry cloth. Leave the brass to develop its patina, or ask us about re-polishing.",
+    imageSlot: "[ product — tars multi-tiered brass chandelier ]",
+    featured: false,
+    specs: [
+      { label: "Metal", value: "Solid yellow brass" },
+      { label: "Work", value: "Hand-chiselled and hand-pierced across several tiers" },
+      { label: "Detail", value: "Horizontal decorative ring (tars)" },
+      { label: "Use", value: "High ceilings, atriums, entrances, hotel lobbies" },
+    ],
+  },
 ];

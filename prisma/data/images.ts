@@ -58,4 +58,18 @@ export const productImages: Record<string, SeedImage[]> = {
     { id: "e5d296b826d03c18fdf911a8.jpg", alt: "Oval hand-hammered copper freestanding bathtub seen from the side, in the workshop" },
     { id: "4b88218298ffec9c7b07279c.jpg", alt: "Hammered copper slipper bathtub with a raised back, in front of a copperware shop in the medina" },
   ],
+  "teardrop-pierced-brass-pendant-lamp": [
+    { id: "2d9b6f0e4a8c1357be902d46.jpg", alt: "Round hand-pierced brass pendant hanging from a carved white plaster ceiling medallion" },
+    { id: "f41a7c3e95d02b68a7e1c093.jpg", alt: "The pierced brass pendant lit, its filigree glowing against the plasterwork ceiling" },
+    { id: "09e5b2d7c4f8a136d0b7e582.jpg", alt: "The pendant seen from below, its fine floral piercing and brass base plate" },
+  ],
+  "flamas-pierced-brass-bell-pendant-lamp": [
+    { id: "a6c3e81f27d94b05c8f1d37e.jpg", alt: "Pierced brass bell pendant hanging from a carved plaster rosette in a corridor, with a brass wall light beside it" },
+    { id: "5e0b94d2a7f6183c4d9e2a61.jpg", alt: "The bell pendant lit in the corridor, its filigree glowing under the carved plaster ceiling" },
+    { id: "c18d7a35e9b402f6a3d58b90.jpg", alt: "The underside of the brass bell pendant, with its fine floral and rosette piercing" },
+  ],
+  "tars-multi-tiered-brass-chandelier": [
+    { id: "7c1f4e9a2b6d8035a1e4f927.jpg", alt: "Tall multi-tiered pierced brass chandelier lit, hanging in a double-height hall with carved plaster walls" },
+    { id: "b3d85a60e7c2914f0a6d3c58.jpg", alt: "The chandelier seen from below, its wide ring and cascading pierced tiers glowing under a plaster ceiling" },
+  ],
 };
