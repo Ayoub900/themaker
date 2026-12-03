@@ -72,4 +72,8 @@ export const productImages: Record<string, SeedImage[]> = {
     { id: "7c1f4e9a2b6d8035a1e4f927.jpg", alt: "Tall multi-tiered pierced brass chandelier lit, hanging in a double-height hall with carved plaster walls" },
     { id: "b3d85a60e7c2914f0a6d3c58.jpg", alt: "The chandelier seen from below, its wide ring and cascading pierced tiers glowing under a plaster ceiling" },
   ],
+  "teardrop-pierced-brass-table-floor-lamp": [
+    { id: "e7a2d94c10b85f3a6c7d1e08.jpg", alt: "Lit teardrop pierced brass lamp on a polished brass base, standing on a marble sill in a living room" },
+    { id: "3f68b1a9d5c2e047a9b3f6d1.jpg", alt: "The same teardrop brass lamp unlit, its fine floral piercing and round brass base on the marble sill" },
+  ],
 };
