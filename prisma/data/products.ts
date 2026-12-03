@@ -350,4 +350,31 @@ export const products: SeedProduct[] = [
       { label: "Use", value: "High ceilings, atriums, entrances, hotel lobbies" },
     ],
   },
+  {
+    slug: "handcrafted-brass-glass-globe-pendant-light",
+    name: "Brass and glass globe pendant light",
+    reference: "12 / 24",
+    material: "Brass frame, translucent glass panels",
+    collection: "Light",
+    summary:
+      "A handcrafted spherical pendant of translucent glass panels set in a brass framework, capped with polished solid brass.",
+    description:
+      "A handcrafted spherical pendant light that blends traditional Moroccan craftsmanship with timeless elegance.\n\n" +
+      "**Design and materials.** An intricate geometric arrangement of translucent glass panels, held together by a durable brass framework. The fixture is crowned and capped with polished solid brass, balancing warm metallic tones with soft, diffused light.\n\n" +
+      "**Artisanal excellence.** Each piece is assembled by master artisans, with exceptional attention to detail in the metalwork and the geometric soldering.\n\n" +
+      "**Ambience.** It gives a warm, welcoming glow and intricate patterns of light, making it a statement piece for living rooms, hallways, dining areas and traditional architectural settings.",
+    priceCents: 0,
+    stock: 0,
+    leadTime: "Made to order, quoted per project",
+    dimensions: "Made to your dimensions",
+    care: "Dust with a soft dry cloth. Leave the brass to develop its patina, or ask us about re-polishing.",
+    imageSlot: "[ product — brass and glass globe pendant ]",
+    featured: false,
+    specs: [
+      { label: "Frame", value: "Brass, soldered by hand" },
+      { label: "Shade", value: "Translucent glass panels in a geometric pattern" },
+      { label: "Finish", value: "Polished solid brass crown and cap" },
+      { label: "Use", value: "Living rooms, hallways, dining areas" },
+    ],
+  },
 ];

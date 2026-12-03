@@ -76,4 +76,9 @@ export const productImages: Record<string, SeedImage[]> = {
     { id: "e7a2d94c10b85f3a6c7d1e08.jpg", alt: "Lit teardrop pierced brass lamp on a polished brass base, standing on a marble sill in a living room" },
     { id: "3f68b1a9d5c2e047a9b3f6d1.jpg", alt: "The same teardrop brass lamp unlit, its fine floral piercing and round brass base on the marble sill" },
   ],
+  "handcrafted-brass-glass-globe-pendant-light": [
+    { id: "8d3a6f1c9e24b705a2c8e417.jpg", alt: "Lit globe pendant of glass panels in a brass frame, glowing under a carved plaster ceiling" },
+    { id: "1b7e5c92a8d40f63e9a1d584.jpg", alt: "The brass and glass globe pendant unlit, hanging below an ornate carved plaster ceiling" },
+    { id: "f6a29d0c3b7e5184c2d9a073.jpg", alt: "The underside of the globe pendant, with its polished brass cap and geometric glass panels" },
+  ],
 };
